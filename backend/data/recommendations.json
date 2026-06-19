@@ -1,0 +1,37 @@
+{
+  "machine learning": [
+    "Complete a Machine Learning course",
+    "Build a House Price Prediction project",
+    "Learn Scikit-Learn fundamentals"
+  ],
+
+  "deep learning": [
+    "Learn Neural Networks",
+    "Build an Image Classification project",
+    "Practice with TensorFlow or PyTorch"
+  ],
+
+  "docker": [
+    "Learn Docker basics",
+    "Containerize a FastAPI project",
+    "Deploy a Docker container locally"
+  ],
+
+  "mlops": [
+    "Learn model deployment",
+    "Understand CI/CD concepts",
+    "Deploy a model using FastAPI"
+  ],
+
+  "numpy": [
+    "Learn NumPy arrays",
+    "Practice matrix operations",
+    "Build data preprocessing scripts"
+  ],
+
+  "pandas": [
+    "Learn DataFrames",
+    "Practice CSV analysis",
+    "Perform EDA on datasets"
+  ]
+}

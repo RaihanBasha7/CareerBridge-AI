@@ -1,0 +1,226 @@
+{
+"numpy": [
+{
+"platform": "YouTube",
+"title": "NumPy Full Course",
+"level": "Beginner"
+}
+],
+"pandas": [
+{
+"platform": "YouTube",
+"title": "Pandas Tutorial for Beginners",
+"level": "Beginner"
+}
+],
+"machine learning": [
+{
+"platform": "Coursera",
+"title": "Machine Learning Specialization",
+"level": "Intermediate"
+}
+],
+"deep learning": [
+{
+"platform": "DeepLearning.AI",
+"title": "Deep Learning Specialization",
+"level": "Intermediate"
+}
+],
+"tensorflow": [
+{
+"platform": "TensorFlow",
+"title": "TensorFlow Official Tutorials",
+"level": "Intermediate"
+}
+],
+"docker": [
+{
+"platform": "YouTube",
+"title": "Docker Crash Course",
+"level": "Beginner"
+}
+],
+"mlops": [
+{
+"platform": "Coursera",
+"title": "MLOps Fundamentals",
+"level": "Advanced"
+}
+],
+"java": [
+{
+"platform": "Oracle",
+"title": "Java Programming Foundations",
+"level": "Beginner"
+}
+],
+"dsa": [
+{
+"platform": "GeeksforGeeks",
+"title": "Data Structures and Algorithms Self-Paced",
+"level": "Intermediate"
+}
+],
+"sql": [
+{
+"platform": "SQLBolt",
+"title": "Interactive SQL Tutorial",
+"level": "Beginner"
+}
+],
+"html": [
+{
+"platform": "MDN",
+"title": "HTML Guide",
+"level": "Beginner"
+}
+],
+"css": [
+{
+"platform": "FreeCodeCamp",
+"title": "Responsive Web Design",
+"level": "Beginner"
+}
+],
+"javascript": [
+{
+"platform": "JavaScript.info",
+"title": "Modern JavaScript Tutorial",
+"level": "Beginner"
+}
+],
+"react": [
+{
+"platform": "React",
+"title": "Official React Documentation",
+"level": "Intermediate"
+}
+],
+"nodejs": [
+{
+"platform": "Node.js",
+"title": "Node.js Learn",
+"level": "Intermediate"
+}
+],
+"git": [
+{
+"platform": "Git",
+"title": "Git Official Documentation",
+"level": "Beginner"
+}
+],
+"github": [
+{
+"platform": "GitHub",
+"title": "GitHub Skills",
+"level": "Beginner"
+}
+],
+"matplotlib": [
+{
+"platform": "Matplotlib",
+"title": "Official Tutorials",
+"level": "Beginner"
+}
+],
+"statistics": [
+{
+"platform": "Khan Academy",
+"title": "Statistics and Probability",
+"level": "Beginner"
+}
+],
+"pytorch": [
+{
+"platform": "PyTorch",
+"title": "PyTorch Learn",
+"level": "Intermediate"
+}
+],
+"computer vision": [
+{
+"platform": "OpenCV",
+"title": "OpenCV Course",
+"level": "Intermediate"
+}
+],
+"nlp": [
+{
+"platform": "Hugging Face",
+"title": "NLP Course",
+"level": "Intermediate"
+}
+],
+"llm": [
+{
+"platform": "DeepLearning.AI",
+"title": "Generative AI for Developers",
+"level": "Intermediate"
+}
+],
+"rag": [
+{
+"platform": "LangChain",
+"title": "RAG Tutorials",
+"level": "Intermediate"
+}
+],
+"vector databases": [
+{
+"platform": "Qdrant",
+"title": "Qdrant Learning Center",
+"level": "Intermediate"
+}
+],
+"kubernetes": [
+{
+"platform": "Kubernetes",
+"title": "Kubernetes Basics",
+"level": "Advanced"
+}
+],
+"aws": [
+{
+"platform": "AWS Skill Builder",
+"title": "Cloud Practitioner Essentials",
+"level": "Beginner"
+}
+],
+"azure": [
+{
+"platform": "Microsoft Learn",
+"title": "Azure Fundamentals",
+"level": "Beginner"
+}
+],
+"oracle cloud": [
+{
+"platform": "Oracle University",
+"title": "OCI Foundations",
+"level": "Beginner"
+}
+],
+"power bi": [
+{
+"platform": "Microsoft Learn",
+"title": "Power BI Learning Path",
+"level": "Beginner"
+}
+],
+"tableau": [
+{
+"platform": "Tableau",
+"title": "Tableau Training Videos",
+"level": "Beginner"
+}
+],
+"system design": [
+{
+"platform": "ByteByteGo",
+"title": "System Design Fundamentals",
+"level": "Advanced"
+}
+]
+}
